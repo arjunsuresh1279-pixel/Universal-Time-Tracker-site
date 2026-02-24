@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Digital Clock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="clock-app" role="main">
+    <section class="clock-card" aria-labelledby="title">
+      <p class="badge">LIVE TIME TRACKER</p>
+      <h1 id="title">Professional World Clock</h1>
+      <p class="subtitle">Accurate digital clock with seconds and global timezone selection.</p>
+
+      <div class="display-wrap" aria-live="polite">
+        <div id="time" class="time">00:00:00</div>
+        <div id="ampm" class="ampm">AM</div>
+      </div>
+
+      <div id="date" class="date">Monday, January 1, 2026</div>
+
+      <div class="controls">
+        <label for="timezone">Select country / timezone</label>
+        <select id="timezone" name="timezone" aria-label="Select timezone"></select>
+      </div>
+
+      <div class="meta">
+        <span>Timezone:</span>
+        <strong id="zoneLabel">Asia/Kolkata</strong>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
